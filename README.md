@@ -303,7 +303,7 @@ If you use System A in your research, please cite:
 ```bibtex
 @article{system-a-2026,
   title={System A: Fractal Flux / DREM Generation for Dual System and REM-Evo},
-  author={Your Name},
+  author={McPhetridge, Mitchell D.},
   year={2026},
   note={GitHub: mitchell-d00/System-A-Fractal-Flux-DREM-Generation-for-Dual-System-and-REM-Evo}
 }
@@ -313,9 +313,7 @@ If you use System A in your research, please cite:
 
 ## 📄 License
 
-This project is licensed under the MIT License – see LICENSE file for details.
-
----
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
 
 ## ❓ Questions & Support
 
